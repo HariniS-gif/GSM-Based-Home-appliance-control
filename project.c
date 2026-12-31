@@ -79,7 +79,7 @@ int main()
     uart_str("AT+CNMI=2,2,0,0,0\r\n");
     ms_delay(2000);
 
-    uart_str("AT+CMGS=\"+918072940814\"\r\n");
+    uart_str("AT+CMGS=\"+910000000000\"\r\n");
     ms_delay(2000);
     uart_str("Gsm Is Ready To receive the commands:");
     ms_delay(2000);
@@ -185,7 +185,7 @@ int main()
 		}
 		else
 		{
-			uart_str("at+cmgs=\"+916369696600\"\r\n");
+			uart_str("at+cmgs=\"+910000000000\"\r\n");
 			ms_delay(2000);
 			uart_str("Invalid Command is received:");
 			ms_delay(2000);
